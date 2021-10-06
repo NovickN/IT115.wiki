@@ -1,1 +1,7 @@
-Welcome to the IT115 wiki!
+Welcome to the IT115 wiki! This is a short Wiki created to answer The Difference between High-Level and Low-Level Languages on a low-level understanding from a few classmates. 
+
+Link to other student pages below.
+
+
+
+
