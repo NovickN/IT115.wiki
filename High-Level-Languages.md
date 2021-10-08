@@ -4,7 +4,7 @@ History: After the World War II, Grace Hopper worked on the UNIVAC which was the
 
 Most common high-level languages include C++, C#, Cobol, Java, JavaScript, PHP, Python and so on. Each language has a different syntax and is designed for a different purpose. Some are created for web development and others are for desktop software programs.  They all must be processed by a compiler or interpreter so that the computers can understand and execute the code. [(Source 3)](https://techterms.com/definition/high-level_language)
 
-
+contact email: nhi.thithaonguyen@seattlecolleges.edu
 
 
 
