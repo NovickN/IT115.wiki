@@ -2,9 +2,7 @@
 
 The main differences between high-level and low-level languages are that the high level is going to be built on top of the low-level language. The low-level language is the foundation of the OS and is what allows you to customize or build on it further. 
 
-The main difference between the high-level language and low-level language is that Programmers can easily understand or interpret or compile the high-level language in comparison to machines. ... High-level language is less memory efficient. Low-level language is high memory efficient. 
-
-According to this [Article](https://www.geeksforgeeks.org/difference-between-high-level-and-low-level-languages/#:~:text=The%20main%20difference%20between%20high,language%20in%20comparison%20of%20machine.&text=High%20level%20language%20is%20less,language%20is%20high%20memory%20efficient.) 
+The main difference between the high-level language and low-level language is that Programmers can easily understand or interpret or compile the high-level language in comparison to machines. ... High-level language is less memory efficient. Low-level language is high memory efficient. According to this [Article](https://www.geeksforgeeks.org/difference-between-high-level-and-low-level-languages/#:~:text=The%20main%20difference%20between%20high,language%20in%20comparison%20of%20machine.&text=High%20level%20language%20is%20less,language%20is%20high%20memory%20efficient.) 
 
 A single statement may execute several instructions. The statements can be directly mapped to processor instructions. BASIC, Perl, Pascal, COBOL, Ruby etc are examples of High-Level Languages. Machine language and Assembly language are Low-Level Languages. [Reference ](https://www.w3schools.in/difference-between-high-level-language-and-low-level-language/)
 
