@@ -3,7 +3,7 @@ Welcome to the IT115 wiki! This is a short Wiki created to answer The Difference
 Link to other student pages below.
 
 Nicholas N - https://github.com/NovickN/IT115/wiki/The-Difference-between-High-Level-and-Low-Level-Languages
-Nhi Nguyen - 
+Nhi Nguyen - https://github.com/NovickN/IT115/wiki/High-Level-Languages
 Alex Buck - 
 Grace Rathbone - 
 
