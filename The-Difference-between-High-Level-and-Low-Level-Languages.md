@@ -6,6 +6,8 @@ The main difference between the high-level language and low-level language is th
 
 According to this [Article](https://www.geeksforgeeks.org/difference-between-high-level-and-low-level-languages/#:~:text=The%20main%20difference%20between%20high,language%20in%20comparison%20of%20machine.&text=High%20level%20language%20is%20less,language%20is%20high%20memory%20efficient.) 
 
+A single statement may execute several instructions. The statements can be directly mapped to processor instructions. BASIC, Perl, Pascal, COBOL, Ruby etc are examples of High-Level Languages. Machine language and Assembly language are Low-Level Languages. [Reference ](https://www.w3schools.in/difference-between-high-level-language-and-low-level-language/)
+
 Contact Info: Nicholas.Novick@Seattlecolleges.edu
 
 
