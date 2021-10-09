@@ -5,4 +5,5 @@ There are [two types](https://www.bbc.co.uk/bitesize/guides/z4cck2p/revision/2) 
 [Assembly language](https://www.bbc.co.uk/bitesize/guides/z4cck2p/revision/2) or [ASM](https://www.computerhope.com/jargon/a/al.htm) consists of abbreviations of statements that are easier to distinguish from one another compared to the binary. This makes ASM easier for programmers to understand, which allows room for the programmer to find bugs, write the program quickly, and memorize the mnemonics they want to use. ASM requires precision in the written code and allows the programmer to have the most control over what they want the computer to accomplish.
 
 Grace Rathbone
+
 Contact: grace.rathbone@seattlecolleges.edu
