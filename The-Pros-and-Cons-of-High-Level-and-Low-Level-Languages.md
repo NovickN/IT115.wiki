@@ -2,7 +2,7 @@
 The main upside of high-level languages is that they are easy to use and understand. These languages use English-like words that are closer to our natural language, therefor making it much easier to understand. Another pro is that HLL's are machine independent, meaning that they are portable across any computer with little to no modifications needed. High-Level Languages are also very easy to debug and understand. You don't have to be able to understand the actual program coding, just the overall logic of it.
 
 **Cons of High-Level Languages**:
-The main downside of HLL's is that accessing the hardware of a computer is very difficult. These languages are also much less memory efficient. Another con is that they are slow with execution. These languages need to be translated into machine language, which can slow down the execution time of a program. As you can tell, High_level Languages don't have very many downsides to them considering they are very useful when it comes to programming.
+The main downside of HLL's is that accessing the hardware of a computer is very difficult. These languages are also much less memory efficient. Another con is that they are slow with execution. These languages need to be translated into machine language, which can slow down the execution time of a program. As you can tell, High-Level Languages don't have very many downsides to them considering they are very useful when it comes to programming.
 
 **Examples of High-Level Languages**:
 - Python
