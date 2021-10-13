@@ -1,5 +1,3 @@
-Welcome to the IT115 wiki! This is a short Wiki created to answer The Difference between High-Level and Low-Level Languages on a low-level understanding from a few classmates. 
-
 [High Level Languages](https://github.com/NovickN/IT115/wiki/High-Level-Languages)
 
 [Low Level Programming Langauges](https://github.com/NovickN/IT115/wiki/Low-Level-Programming-Languages)
