@@ -1,20 +1,21 @@
-[High-Level Programming Languages](https://github.com/NovickN/IT115/wiki/High-Level-Languages)
+[High-Level Programming Languages](https://github.com/NovickN/IT115/wiki/2:-High-Level-Programming-Languages)
 
-[Low-Level Programming Langauges](https://github.com/NovickN/IT115/wiki/Low-Level-Programming-Languages)
+[Low-Level Programming Langauges](https://github.com/NovickN/IT115/wiki/3:-Low-Level-Programming-Languages)
 
-[The Difference Between High-Level and Low-Level Languages](https://github.com/NovickN/IT115/wiki/The-Difference-between-High-Level-and-Low-Level-Languages)
+[The Difference Between High-Level and Low-Level Languages](https://github.com/NovickN/IT115/wiki/4:-The-Difference-between-High-Level-and-Low-Level-Languages)
 
-[The Pros and Cons of High-Level and Low-Level Languages](https://github.com/NovickN/IT115/wiki/The-Pros-and-Cons-of-High-Level-and-Low-Level-Languages)
+[The Pros and Cons of High-Level and Low-Level Languages](https://github.com/NovickN/IT115/wiki/5:-The-Pros-and-Cons-of-High-Level-and-Low-Level-Languages)
 
-Link to other student pages below.
 
-Nicholas N - https://github.com/NovickN/IT115/wiki/The-Difference-between-High-Level-and-Low-Level-Languages
+Student's Pages
+Nhi Nguyen - https://github.com/NovickN/IT115/wiki/2:-High-Level-Programming-Languages
 
-Nhi Nguyen - https://github.com/NovickN/IT115/wiki/High-Level-Languages
+Grace Rathbone - https://github.com/NovickN/IT115/wiki/3:-Low-Level-Programming-Languages
 
-Alex Buck - https://github.com/NovickN/IT115/wiki/The-Pros-and-Cons-of-High-Level-and-Low-Level-Languages
+Nicholas N - https://github.com/NovickN/IT115/wiki/4:-The-Difference-between-High-Level-and-Low-Level-Languages
 
-Grace Rathbone - https://github.com/NovickN/IT115/wiki/Low-Level-Programming-Languages
+Alex Buck - https://github.com/NovickN/IT115/wiki/5:-The-Pros-and-Cons-of-High-Level-and-Low-Level-Languages
+
 
 
 
