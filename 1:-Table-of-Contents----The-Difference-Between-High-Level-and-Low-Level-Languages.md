@@ -7,7 +7,7 @@
 [The Pros and Cons of High-Level and Low-Level Languages](https://github.com/NovickN/IT115/wiki/5:-The-Pros-and-Cons-of-High-Level-and-Low-Level-Languages)
 
 
-Student's Pages
+Student Page Links
 
 Nhi Nguyen - https://github.com/NovickN/IT115/wiki/2:-High-Level-Programming-Languages
 
